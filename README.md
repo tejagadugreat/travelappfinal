@@ -1,20 +1,20 @@
-# 🎒 Travel App - MERN Stack Mobile Travel Management
+#  Travel App - MERN Stack Mobile Travel Management
 
 A full-stack travel management application built with MERN (MongoDB, Express, React, Node.js) that allows users to track trips, expenses, itineraries, places visited, and upload documents/photos.
 
-## ✨ Features
+##  Features
 
-- 🔐 **User Authentication** - Secure JWT-based login/registration
-- 🗺️ **Trip Management** - Create, view, edit, and delete trips
-- 💰 **Expense Tracking** - Track expenses for each trip
-- 📅 **Itinerary Planning** - Add daily itinerary items
-- 📍 **Places Visited** - Record places you've visited during trips
-- 📸 **Media Uploads** - Upload photos and documents (Cloudinary integration)
-- 📱 **PWA Support** - Installable on mobile devices
-- 🌙 **Dark Mode** - Light/dark theme support
-- 📊 **Trip Analytics** - View trip statistics and summaries
+-  **User Authentication** - Secure JWT-based login/registration
+-  **Trip Management** - Create, view, edit, and delete trips
+-  **Expense Tracking** - Track expenses for each trip
+-  **Itinerary Planning** - Add daily itinerary items
+-  **Places Visited** - Record places you've visited during trips
+-  **Media Uploads** - Upload photos and documents (Cloudinary integration)
+-  
+-  **Dark Mode** - Light/dark theme support
+-  **Trip Analytics** - View trip statistics and summaries
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Backend
 - **Node.js** - Runtime environment
@@ -32,14 +32,14 @@ A full-stack travel management application built with MERN (MongoDB, Express, Re
 - **Context API** - State management
 - **PWA** - Progressive Web App support
 
-## 📋 Prerequisites
+##  Prerequisites
 
 - Node.js (v14 or higher)
 - MongoDB (local or Atlas)
 - npm or yarn
 - Cloudinary account (optional, for media uploads)
 
-## 🚀 Installation
+##  Installation
 
 ### 1. Clone the repository
 
@@ -109,7 +109,7 @@ This app is a Progressive Web App (PWA) and can be installed on mobile devices.
 
 See [MOBILE_INSTALL_GUIDE.md](./MOBILE_INSTALL_GUIDE.md) for detailed instructions.
 
-## 🌐 Deployment
+##  Deployment
 
 ### Backend Deployment (Render/Railway)
 1. Push code to GitHub
@@ -123,7 +123,7 @@ See [MOBILE_INSTALL_GUIDE.md](./MOBILE_INSTALL_GUIDE.md) for detailed instructio
 3. Set `REACT_APP_API_URL` to your backend URL
 4. Redeploy
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 travelappfinal/
@@ -150,7 +150,7 @@ travelappfinal/
 └── README.md
 ```
 
-## 🔑 API Endpoints
+## API Endpoints
 
 ### Authentication
 - `POST /api/auth/register` - Register new user
@@ -187,21 +187,21 @@ travelappfinal/
 - `POST /api/media` - Upload media
 - `DELETE /api/media/:id` - Delete media
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📝 License
+##  License
 
 This project is open source and available under the MIT License.
 
-## 👤 Author
+##  Author
 
 **tejagadugreat**
 
 - GitHub: [@tejagadugreat](https://github.com/tejagadugreat)
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - React team for the amazing framework
 - MongoDB for the database
@@ -210,5 +210,5 @@ This project is open source and available under the MIT License.
 
 ---
 
-Made with ❤️ using MERN Stack
+Made with using MERN Stack
 
